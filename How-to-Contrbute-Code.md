@@ -4,4 +4,7 @@
 4. Work on your local code, make changes, commit your changes, push back up to your github remote etc.
 5. You can keep your fork updated from the ICG master using [this technique](http://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)
 5. When you believe your work is ready for prime time, on your github repository, click the "Create Pull Request" button. Select Islandora-Collaboration-Group/icg_csv_import:master branch as the target. Describe the work you have done and what problem it solves.
+6. Other "watchers" on this repository will be notified of your pull request. They can merge it into their own forks and test it.
+7. Testers might have feedback for you and comment on the pull request. You might want to make changes and either withdraw your pull request or update it.
+8. Once we are satisfied that your work should be committed to the master branch, the pull request will be merged and closed.
 
